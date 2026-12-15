@@ -182,3 +182,5 @@ section[id]{scroll-margin-top:82px}
 @media(max-width:1100px){#exco .leader-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:850px){#exco .leader-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){#exco .leader-grid{grid-template-columns:1fr}}
+.brand .brand-badge{width:auto;height:56px;object-fit:contain;display:block}
+@media(max-width:560px){.brand .brand-badge{width:auto;height:46px}}

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import logo from '../assets/pesona-logo.webp'
+import badge from '../assets/pesona-badge.webp'
 import { navLinks } from '../data/content.js'
 
 export default function Navbar() {
@@ -8,12 +8,8 @@ export default function Navbar() {
   return (
     <header className="nav">
       <div className="container navin">
-        <a className="brand" href="#home">
-          <img src={logo} alt="PESONA emblem" />
-          <span>
-            <strong>PESONA</strong>
-            <small>Persatuan Solusi Niaga Sabah</small>
-          </span>
+        <a className="brand" href="#home" aria-label="PESONA home">
+          <img className="brand-badge" src={badge} alt="PESONA, Persatuan Solusi Niaga Sabah" />
         </a>
         <nav className={`links${open ? ' open' : ''}`} id="navlinks">
           {navLinks.map((link) => (
