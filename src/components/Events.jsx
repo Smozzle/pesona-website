@@ -2,7 +2,7 @@ import { events, officialEmail } from '../data/content.js'
 
 export default function Events({ onRsvp }) {
   return (
-    <section className="section" id="events">
+    <section className="section white" id="events">
       <div className="container">
         <div className="section-head">
           <div className="kicker">Be part of the journey</div>

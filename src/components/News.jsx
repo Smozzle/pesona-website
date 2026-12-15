@@ -2,7 +2,7 @@ import { newsItems } from '../data/content.js'
 
 export default function News() {
   return (
-    <section className="section white" id="news">
+    <section className="section" id="news">
       <div className="container">
         <div className="section-head">
           <div className="kicker">What&apos;s happening</div>

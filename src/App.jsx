@@ -4,6 +4,7 @@ import Hero from './components/Hero.jsx'
 import LatestNews from './components/LatestNews.jsx'
 import About from './components/About.jsx'
 import Leadership from './components/Leadership.jsx'
+import Exco from './components/Exco.jsx'
 import Branches from './components/Branches.jsx'
 import Events from './components/Events.jsx'
 import News from './components/News.jsx'
@@ -25,6 +26,7 @@ export default function App() {
         <LatestNews />
         <About />
         <Leadership />
+        <Exco />
         <Branches />
         <Events onRsvp={setRsvpEvent} />
         <News />

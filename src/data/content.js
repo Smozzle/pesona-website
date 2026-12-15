@@ -4,6 +4,7 @@ export const navLinks = [
   { href: '#home', label: 'Home' },
   { href: '#about', label: 'About' },
   { href: '#leadership', label: 'Leadership' },
+  { href: '#exco', label: 'EXCO' },
   { href: '#branches', label: 'Branches' },
   { href: '#events', label: 'Events' },
   { href: '#news', label: 'News & Gallery' },
@@ -22,20 +23,21 @@ const mtPositions = [
   'Deputy Treasurer',
 ]
 
-export const leaders = [
-  ...mtPositions.map((position) => ({
-    category: 'Majlis Tertinggi',
-    position,
-    name: null,
-    photo: null,
-  })),
-  ...Array.from({ length: 18 }, (_, i) => ({
-    category: 'EXCO Portfolio',
-    position: `EXCO Portfolio ${String(i + 1).padStart(2, '0')}`,
-    name: null,
-    photo: null,
-  })),
-]
+// Majlis Tertinggi (MT): fill in name and photo once confirmed.
+export const mtLeaders = mtPositions.map((position) => ({
+  category: 'Majlis Tertinggi',
+  position,
+  name: null,
+  photo: null,
+}))
+
+// EXCO: rename each portfolio (e.g. 'Youth & Sports') once PESONA confirms them.
+export const excoPortfolios = Array.from({ length: 18 }, (_, i) => ({
+  category: 'EXCO',
+  position: `EXCO Portfolio ${String(i + 1).padStart(2, '0')}`,
+  name: null,
+  photo: null,
+}))
 
 export const events = [
   {

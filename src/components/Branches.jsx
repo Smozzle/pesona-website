@@ -1,6 +1,6 @@
 export default function Branches() {
   return (
-    <section className="section white" id="branches">
+    <section className="section" id="branches">
       <div className="container">
         <div className="section-head">
           <div className="kicker">Growing together</div>
