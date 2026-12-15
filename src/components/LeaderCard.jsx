@@ -5,7 +5,6 @@ export default function LeaderCard({ leader }) {
         {leader.photo ? <img src={leader.photo} alt={leader.name ?? leader.position} /> : '＋'}
       </div>
       <strong>{leader.position}</strong>
-      <small>{leader.category}</small>
       <p>{leader.name ?? 'Name & profile to be added'}</p>
     </article>
   )
