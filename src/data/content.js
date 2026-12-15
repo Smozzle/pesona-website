@@ -31,12 +31,65 @@ export const mtLeaders = mtPositions.map((position) => ({
   photo: null,
 }))
 
-// EXCO: rename each portfolio (e.g. 'Youth & Sports') once PESONA confirms them.
-export const excoPortfolios = Array.from({ length: 18 }, (_, i) => ({
-  category: 'EXCO',
-  position: `EXCO Portfolio ${String(i + 1).padStart(2, '0')}`,
-  name: null,
-  photo: null,
+// EXCO: 18 portfolios in 4 clusters. Fill in name and photo once confirmed.
+const excoData = [
+  {
+    id: 'A',
+    title: 'Tadbir Urus, Dasar & Jaringan',
+    portfolios: [
+      'Perancangan Strategik, Dasar & Hubungan Kerajaan',
+      'Kewangan, Pelaburan & Akses Pembiayaan',
+      'Perundangan, Tadbir Urus & Pematuhan',
+      'Komunikasi Korporat, Media & Penjenamaan',
+      'Penyelidikan, Data & Khidmat Nasihat Pensijilan',
+    ],
+  },
+  {
+    id: 'B',
+    title: 'Ekonomi Digital, Industri & Infrastruktur',
+    portfolios: [
+      'Keusahawanan, PKS & Pemula Niaga (Startup)',
+      'Teknologi, Inovasi & Kecerdasan Buatan (AI)',
+      'Ekonomi Gig, Pekerja Bebas & Ekonomi Oren',
+      'Logistik, Rantaian Bekalan & Infrastruktur Niaga',
+      'Perdagangan Serantau & Antarabangsa (BIMP-EAGA / IKN)',
+    ],
+  },
+  {
+    id: 'C',
+    title: 'Sektor Tunjang Sabah & Kelestarian',
+    portfolios: [
+      'Agro-Makanan, Perikanan & Ekonomi Biru',
+      'Pelancongan, Kebudayaan & Kelestarian Hijau (ESG)',
+    ],
+  },
+  {
+    id: 'D',
+    title: 'Modal Insan, Wilayah & Kesejahteraan Komuniti',
+    portfolios: [
+      'Pendidikan, Latihan & Pembangunan Bakat (TVET)',
+      'Belia & Sukan',
+      'Pemerkasaan Wanita, Kesihatan & Inklusiviti',
+      'Kebajikan, Sosial & Tanggungjawab Korporat (CSR)',
+      'Pembangunan Luar Bandar & Wilayah',
+      'Keahlian, Cawangan Parlimen & Advokasi PBT',
+    ],
+  },
+];
+
+let excoNumber = 0
+export const excoClusters = excoData.map((cluster) => ({
+  id: cluster.id,
+  title: cluster.title,
+  portfolios: cluster.portfolios.map((portfolio) => {
+    excoNumber += 1
+    return {
+      category: `EXCO ${String(excoNumber).padStart(2, '0')}`,
+      position: `EXCO ${portfolio}`,
+      name: null,
+      photo: null,
+    }
+  }),
 }))
 
 export const events = [

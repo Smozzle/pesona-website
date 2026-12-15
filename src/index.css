@@ -170,3 +170,16 @@ button,input,textarea,select{font:inherit}
 section[id]{scroll-margin-top:82px}
 @media(max-width:1180px){.links{display:none;position:absolute;top:82px;left:0;right:0;background:#fffdf8;padding:18px 24px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.navin>.btn{display:none}}
 @media(max-width:560px){section[id]{scroll-margin-top:72px}}
+.cluster{margin-top:34px}.cluster:first-of-type{margin-top:0}
+.cluster-head{display:flex;align-items:center;gap:14px;padding-bottom:12px;margin-bottom:16px;border-bottom:1px solid var(--line)}
+.cluster-tag{flex:none;background:var(--navy);color:var(--gold2);font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px}
+.cluster-head h3{font:normal 21px/1.3 Georgia,serif;color:var(--navy);margin:0;flex:1}
+.cluster-count{flex:none;font-size:11px;color:var(--muted);letter-spacing:.06em}
+#exco .leader strong{font-size:15px;line-height:1.35}
+@media(max-width:560px){.cluster-head{flex-wrap:wrap;gap:6px 10px}.cluster-head h3{flex-basis:100%;order:3;font-size:19px}.cluster-count{margin-left:auto}}
+#exco .leader-grid{grid-template-columns:repeat(6,1fr);gap:12px}
+#exco .leader{padding:14px}
+#exco .avatar{height:110px}
+@media(max-width:1100px){#exco .leader-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:850px){#exco .leader-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){#exco .leader-grid{grid-template-columns:1fr}}
