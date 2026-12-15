@@ -1,10 +1,12 @@
 import logo from '../assets/pesona-logo.webp'
+import badge from '../assets/pesona-badge.webp'
 
 export default function Hero() {
   return (
     <section className="hero">
       <div className="container hero-grid">
         <div>
+          <img className="hero-badge" src={badge} alt="PESONA, Persatuan Solusi Niaga Sabah" />
           <div className="eyebrow">A collective voice. A shared purpose.</div>
           <h1>
             Building a stronger <em>community,</em> together.
