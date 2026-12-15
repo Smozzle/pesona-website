@@ -9,7 +9,7 @@ export default function Footer({ onAdminClick }) {
           <div>
             <b>PESONA</b>
             <br />
-            <small>EST. 2026 · OFFICIAL WEBSITE CONCEPT</small>
+            <small>PERSATUAN SOLUSI NIAGA SABAH · EST. 2026</small>
           </div>
         </div>
         <small>© 2026 PESONA. Website draft for review.</small>

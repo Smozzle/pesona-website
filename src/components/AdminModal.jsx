@@ -9,7 +9,7 @@ export default function AdminModal({ onClose }) {
     <Modal onClose={onClose} labelledBy="admin-title">
       <div className="admin-tag">Restricted access</div>
       <h3 id="admin-title">MT Admin Panel</h3>
-      <p style={{ fontSize: 12, color: '#68776f' }}>
+      <p style={{ fontSize: 12, color: '#66717e' }}>
         Prototype access screen. A real deployment requires secure authentication and role-based permissions.
       </p>
       <form onSubmit={(e) => { e.preventDefault(); setShowPreview(true) }}>

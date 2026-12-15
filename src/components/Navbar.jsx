@@ -12,7 +12,7 @@ export default function Navbar() {
           <img src={logo} alt="PESONA emblem" />
           <span>
             <strong>PESONA</strong>
-            <small>Persatuan · Est. 2026</small>
+            <small>Persatuan Solusi Niaga Sabah</small>
           </span>
         </a>
         <nav className={`links${open ? ' open' : ''}`} id="navlinks">

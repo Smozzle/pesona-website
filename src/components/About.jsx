@@ -6,7 +6,7 @@ export default function About() {
           <div className="kicker">Get to know us</div>
           <h2>About PESONA</h2>
           <p>
-            PESONA brings people together through leadership, shared values and community
+            PESONA, the Persatuan Solusi Niaga Sabah, brings people together through leadership, shared values and community
             participation. This space introduces the association, its direction and the latest updates.
           </p>
         </div>
