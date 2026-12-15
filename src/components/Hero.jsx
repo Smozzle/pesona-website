@@ -19,11 +19,6 @@ export default function Hero() {
             <a className="btn" href="#about">Discover PESONA</a>
             <a className="btn outline" href="#membership">Explore Membership</a>
           </div>
-          <div className="hero-foot">
-            <span>✦ ESTABLISHED 2026</span>
-            <span>✦ MEMBER-LED COMMUNITY</span>
-            <span>✦ SABAH, MALAYSIA</span>
-          </div>
         </div>
         <div className="hero-seal">
           <img src={logo} alt="PESONA shield emblem" />

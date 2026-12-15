@@ -30,7 +30,6 @@ button,input,textarea,select{font:inherit}
 .hero .outline{color:white;border-color:#ffffff70}
 .hero-seal{display:flex;justify-content:center;align-items:center}
 .hero-seal img{width:min(100%,300px);height:auto;filter:drop-shadow(0 22px 30px #020c18a6)}
-.hero-foot{margin-top:44px;padding-top:18px;border-top:1px solid #ffffff26;display:flex;gap:30px;flex-wrap:wrap;color:#c0cddd;font-size:12px;letter-spacing:.06em}
 .section{padding:82px 0}
 .section.white{background:#fff}
 .section-head{max-width:660px;margin-bottom:34px}
