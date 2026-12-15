@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
+
+# Office lock files
+~$*
+
+# Environment and secrets (for the future backend)
+.env
+.env.*
+*.key
+*.pem
+
+# Dependencies and builds (for the future backend)
+node_modules/
+vendor/
+dist/
