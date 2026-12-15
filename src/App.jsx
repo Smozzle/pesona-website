@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import TopBar from './components/TopBar.jsx'
 import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero.jsx'
 import LatestNews from './components/LatestNews.jsx'
@@ -20,7 +19,6 @@ export default function App() {
 
   return (
     <>
-      <TopBar />
       <Navbar />
       <main id="home">
         <Hero />
