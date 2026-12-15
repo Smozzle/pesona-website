@@ -26,31 +26,54 @@ MT positions: President, Deputy President, Secretary, Deputy Secretary, Treasure
 
 ```
 pesona-website/
-├── index.html                 Page structure, styles and prototype interactions
-├── assets/
-│   └── pesona-logo.webp       PESONA shield emblem (web-optimised)
+├── index.html                  Page shell loaded by Vite
+├── src/
+│   ├── main.jsx                React entry point
+│   ├── App.jsx                 Page layout and pop-up state
+│   ├── index.css               All site styles
+│   ├── assets/
+│   │   └── pesona-logo.webp    PESONA shield emblem (web-optimised)
+│   ├── data/
+│   │   └── content.js          Leaders, events, news, email: edit content here
+│   └── components/             One file per section (Navbar, Hero, Leadership, ...)
 ├── docs/
 │   └── PESONA_Website_System_Documentation.docx
-├── .nojekyll                  Serves files as-is on GitHub Pages
-└── README.md
+├── .github/workflows/
+│   └── deploy.yml              Builds and publishes to GitHub Pages on every push to main
+├── vite.config.js
+└── package.json
 ```
 
 ## Running locally
 
-No build step is needed. Open `index.html` in a browser, or serve the folder:
+Needs [Node.js](https://nodejs.org) 20.19 or newer (22 LTS recommended).
 
 ```bash
-python -m http.server 8000
-# then open http://localhost:8000
+npm install      # first time only
+npm run dev      # starts the site at http://localhost:5173/pesona-website/
 ```
+
+Other commands:
+
+```bash
+npm run build    # production build into dist/
+npm run preview  # serve the production build locally
+```
+
+## Editing content
+
+Most placeholder text lives in `src/data/content.js`. For example, to add a leader's name and photo,
+put the photo in `src/assets/`, import it at the top of `content.js`, and fill in `name` and `photo`
+for that position. The official email is set once in `officialEmail`.
 
 ## Publishing with GitHub Pages
 
 1. Go to **Settings → Pages** in this repository.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select the `main` branch and the `/ (root)` folder, then save.
+2. Under **Build and deployment → Source**, choose **GitHub Actions**.
+3. Push to `main`. The workflow builds the site and publishes it.
 
-The site will be available at `https://<username>.github.io/pesona-website/`.
+The site will be available at `https://smozzle.github.io/pesona-website/`.
+If the repository is renamed, update `base` in `vite.config.js` to match.
 
 ## Before launch
 
@@ -64,4 +87,4 @@ See [`docs/PESONA_Website_System_Documentation.docx`](docs/PESONA_Website_System
 
 ## Tech
 
-HTML, CSS and vanilla JavaScript. No frameworks or dependencies.
+React 19 and Vite, with plain CSS. No UI framework.
