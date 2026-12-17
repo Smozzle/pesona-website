@@ -1,5 +1,7 @@
 // Site content in one place. Replace placeholders here once PESONA approves the details.
 
+import sharonPhoto from '../assets/leaders/sharon-june-martin.webp'
+
 export const navLinks = [
   { href: '#home', label: 'Home' },
   { href: '#about', label: 'About' },
@@ -52,7 +54,7 @@ export const about = {
 const mtData = [
   { position: 'President', name: 'Sitti Zaynab binti Basalie' },
   { position: 'Deputy President', name: 'Danial Asyraf bin Abd Rahman' },
-  { position: 'Secretary', name: 'Sharon June Martin' },
+  { position: 'Secretary', name: 'Sharon June Martin', photo: sharonPhoto },
   { position: 'Deputy Secretary', name: 'Suziliana Mosingkil' },
   { position: 'Treasurer', name: 'Siti Nur Sofia binti Saat' },
   { position: 'Deputy Treasurer', name: 'Mohd Fadzli bin Abd Mumin' },
