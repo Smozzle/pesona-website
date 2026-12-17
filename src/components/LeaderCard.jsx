@@ -4,8 +4,17 @@ export default function LeaderCard({ leader }) {
       <div className="avatar">
         {leader.photo ? <img src={leader.photo} alt={leader.name ?? leader.position} /> : '＋'}
       </div>
-      <strong>{leader.position}</strong>
-      <p>{leader.name ?? 'Name & profile to be added'}</p>
+      {leader.name ? (
+        <>
+          <strong>{leader.name}</strong>
+          <small>{leader.position}</small>
+        </>
+      ) : (
+        <>
+          <strong>{leader.position}</strong>
+          <p>Name &amp; profile to be added</p>
+        </>
+      )}
     </article>
   )
 }

@@ -48,21 +48,20 @@ export const about = {
   mission: null,
 }
 
-const mtPositions = [
-  'President',
-  'Deputy President',
-  'Secretary',
-  'Deputy Secretary',
-  'Treasurer',
-  'Deputy Treasurer',
+// Majlis Tertinggi (MT). Add a photo path once supplied.
+const mtData = [
+  { position: 'President', name: 'Sitti Zaynab binti Basalie' },
+  { position: 'Deputy President', name: 'Danial Asyraf bin Abd Rahman' },
+  { position: 'Secretary', name: 'Sharon June Martin' },
+  { position: 'Deputy Secretary', name: 'Suziliana Mosingkil' },
+  { position: 'Treasurer', name: 'Siti Nur Sofia binti Saat' },
+  { position: 'Deputy Treasurer', name: 'Mohd Fadzli bin Abd Mumin' },
 ]
 
-// Majlis Tertinggi (MT): fill in name and photo once confirmed.
-export const mtLeaders = mtPositions.map((position) => ({
+export const mtLeaders = mtData.map((leader) => ({
   category: 'Majlis Tertinggi',
-  position,
-  name: null,
   photo: null,
+  ...leader,
 }))
 
 // EXCO: 18 portfolios in 4 clusters. Fill in name and photo once confirmed.

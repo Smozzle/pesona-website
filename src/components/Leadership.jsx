@@ -19,7 +19,7 @@ export default function Leadership() {
           ))}
         </div>
         <p className="fine">
-          Profile photos and names are placeholders until official details are supplied.
+          Profile photos will be added once supplied.
         </p>
       </div>
     </section>
