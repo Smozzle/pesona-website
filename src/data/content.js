@@ -143,7 +143,7 @@ export const events = [
     id: 'programme',
     title: { ms: 'Program PESONA akan datang', en: 'Upcoming PESONA programme' },
     day: '—',
-    dateLabel: { ms: 'Tarikh akan dimaklumkan', en: 'Date TBC' },
+    dateLabel: { ms: 'Tarikh akan diumum', en: 'Date TBC' },
     description: {
       ms: 'Butiran acara dan lokasi akan diumumkan tidak lama lagi.',
       en: 'Event details and venue will be announced soon.',
@@ -153,7 +153,7 @@ export const events = [
     id: 'gathering',
     title: { ms: 'Perhimpunan komuniti', en: 'Community gathering' },
     day: '—',
-    dateLabel: { ms: 'Tarikh akan dimaklumkan', en: 'Date TBC' },
+    dateLabel: { ms: 'Tarikh akan diumum', en: 'Date TBC' },
     description: {
       ms: 'Maklumat lanjut akan dikongsi setelah disahkan.',
       en: 'More information will be shared once confirmed.',
