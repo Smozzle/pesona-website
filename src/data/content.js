@@ -14,6 +14,40 @@ export const navLinks = [
 
 export const officialEmail = 'pesona.official@example.com'
 
+// About: from Perlembagaan PESONA, Fasal 1 (Nama).
+export const about = {
+  fullName: 'Persatuan Solusi Niaga Sabah',
+  shortName: 'PESONA',
+  status: 'Negeri',
+  definition:
+    '"Persatuan Solusi Niaga Sabah" ditakrifkan sebagai sebuah entiti pertubuhan kolektif yang menghimpunkan komuniti peniaga dan usahawan di negeri Sabah, berperanan sebagai pemangkin daya saing melalui penyediaan jalan penyelesaian strategik, inovatif, dan berdaya laksana bagi memacu pertumbuhan ekonomi, kemampanan ekosistem perniagaan tempatan, serta pembelaan kebajikan warganya.',
+  nameMeaning: [
+    {
+      word: 'Persatuan',
+      meaning:
+        'Satu gabungan, muafakat, dan kesatuan kolektif dalam kalangan usahawan, peniaga, penggiat industri, dan profesional ekonomi yang berteraskan kerjasama erat demi kepentingan bersama.',
+    },
+    {
+      word: 'Solusi',
+      meaning:
+        'Mencerminkan peranan persatuan sebagai pusat resolusi, inovasi, dan strategi praktikal. Kata ini menekankan komitmen persatuan dalam merungkai cabaran operasi, pemasaran, kewangan, digitalisasi, dan dasar yang dihadapi ekosistem perniagaan.',
+    },
+    {
+      word: 'Niaga',
+      meaning:
+        'Mewakili teras aktiviti ekonomi, perdagangan, keusahawanan, dan pembangunan perniagaan mampan bagi menjana pertumbuhan nilai, peluang pekerjaan, dan daya saing pasaran.',
+    },
+    {
+      word: 'Sabah',
+      meaning:
+        'Menandakan identiti geografi, fokus komuniti, serta komitmen persatuan dalam memacu pembangunan sosioekonomi tempatan berasaskan potensi sumber dan landskap perdagangan negeri Sabah.',
+    },
+  ],
+  // Fill in once approved by the Majlis Tertinggi (MT).
+  vision: null,
+  mission: null,
+}
+
 const mtPositions = [
   'President',
   'Deputy President',
