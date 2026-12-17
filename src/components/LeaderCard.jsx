@@ -1,18 +1,23 @@
+import { useLang } from '../i18n/LanguageContext.jsx'
+
 export default function LeaderCard({ leader }) {
+  const { t } = useLang()
+  const position = t(leader.position)
+
   return (
     <article className="leader">
       <div className="avatar">
-        {leader.photo ? <img src={leader.photo} alt={leader.name ?? leader.position} /> : '＋'}
+        {leader.photo ? <img src={leader.photo} alt={leader.name ?? position} /> : '＋'}
       </div>
       {leader.name ? (
         <>
           <strong>{leader.name}</strong>
-          <small>{leader.position}</small>
+          <small>{position}</small>
         </>
       ) : (
         <>
-          <strong>{leader.position}</strong>
-          <p>Name &amp; profile to be added</p>
+          <strong>{position}</strong>
+          <p>{t({ ms: 'Nama & profil akan ditambah', en: 'Name & profile to be added' })}</p>
         </>
       )}
     </article>
