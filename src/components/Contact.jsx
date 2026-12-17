@@ -22,17 +22,11 @@ export default function Contact() {
             <h3>{t({ ms: 'E-mel rasmi', en: 'Official email' })}</h3>
             <p>
               {t({
-                ms: 'Akaun e-mel khas PESONA akan diwujudkan dan dipautkan di sini.',
-                en: 'A dedicated PESONA email account will be created and linked here.',
+                ms: 'Hantarkan pertanyaan anda kepada ibu pejabat PESONA melalui e-mel.',
+                en: 'Send your enquiry to PESONA headquarters by email.',
               })}
             </p>
             <a href={`mailto:${officialEmail}`}>{officialEmail}</a>
-            <p className="fine">
-              {t({
-                ms: 'Gantikan alamat contoh ini dengan e-mel rasmi PESONA sebelum dilancarkan.',
-                en: 'Replace this example address with the official PESONA email before launch.',
-              })}
-            </p>
           </div>
           <div className="contact-card">
             <h3>{t({ ms: 'Ikuti kami', en: 'Connect with us' })}</h3>

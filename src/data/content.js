@@ -14,7 +14,7 @@ export const navLinks = [
   { href: '#contact', label: { ms: 'Hubungi', en: 'Contact' } },
 ]
 
-export const officialEmail = 'pesona.official@example.com'
+export const officialEmail = 'pesonasabah.hq@gmail.com'
 
 // About: from Perlembagaan PESONA, Fasal 1 (Nama). The Malay text is the official wording;
 // the English text is a translation for the English version of the site.
