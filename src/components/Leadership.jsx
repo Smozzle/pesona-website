@@ -19,7 +19,7 @@ export default function Leadership() {
               })}
             </p>
           </div>
-          <span className="status">{t({ ms: '6 jawatan MT', en: '6 MT positions' })}</span>
+          <span className="status">{t({ ms: `${mtLeaders.length} jawatan MT`, en: `${mtLeaders.length} MT positions` })}</span>
         </div>
         <div className="leader-grid mt-grid">
           {mtLeaders.map((leader) => (

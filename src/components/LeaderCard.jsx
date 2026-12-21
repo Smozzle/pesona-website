@@ -13,6 +13,14 @@ export default function LeaderCard({ leader }) {
         <>
           <strong>{leader.name}</strong>
           <small>{position}</small>
+          {leader.bio && <p className="leader-bio">{t(leader.bio)}</p>}
+          {leader.expertise?.length > 0 && (
+            <ul className="leader-tags" aria-label={t({ ms: 'Kepakaran', en: 'Expertise' })}>
+              {leader.expertise.map((item) => (
+                <li key={item.en}>{t(item)}</li>
+              ))}
+            </ul>
+          )}
         </>
       ) : (
         <>

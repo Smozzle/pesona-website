@@ -62,13 +62,112 @@ export const about = {
 }
 
 // Majlis Tertinggi (MT). Add a photo path once supplied.
+// bio and expertise are draft role summaries; confirm each with the MT member before launch.
 const mtData = [
-  { position: { ms: 'Presiden', en: 'President' }, name: 'Sitti Zaynab binti Basalie' },
-  { position: { ms: 'Timbalan Presiden', en: 'Deputy President' }, name: 'Danial Asyraf bin Abd Rahman' },
-  { position: { ms: 'Setiausaha', en: 'Secretary' }, name: 'Sharon June Martin' },
-  { position: { ms: 'Timbalan Setiausaha', en: 'Deputy Secretary' }, name: 'Suziliana Mosingkil' },
-  { position: { ms: 'Bendahari', en: 'Treasurer' }, name: 'Siti Nur Sofia binti Saat' },
-  { position: { ms: 'Timbalan Bendahari', en: 'Deputy Treasurer' }, name: 'Mohd Fadzli bin Abd Mumin' },
+  {
+    position: { ms: 'Presiden', en: 'President' },
+    name: 'Zay Basalie',
+    bio: {
+      ms: 'Menerajui hala tuju strategik PESONA dan mewakili persatuan dalam hubungan bersama kerajaan, industri dan rakan strategik.',
+      en: 'Leads PESONA’s strategic direction and represents the association with government, industry and strategic partners.',
+    },
+    expertise: [
+      { ms: 'Kepimpinan strategik', en: 'Strategic leadership' },
+      { ms: 'Jaringan industri', en: 'Industry networks' },
+      { ms: 'Advokasi usahawan', en: 'Entrepreneur advocacy' },
+    ],
+  },
+  {
+    position: { ms: 'Timbalan Presiden', en: 'Deputy President' },
+    name: 'Danial Asyraf',
+    bio: {
+      ms: 'Membantu Presiden memacu agenda persatuan dan menyelaras pelaksanaan program serta portfolio EXCO.',
+      en: 'Supports the President in driving the association’s agenda and coordinates programmes and EXCO portfolios.',
+    },
+    expertise: [
+      { ms: 'Pengurusan program', en: 'Programme management' },
+      { ms: 'Penyelarasan EXCO', en: 'EXCO coordination' },
+      { ms: 'Pembangunan perniagaan', en: 'Business development' },
+    ],
+  },
+  {
+    position: { ms: 'Naib Presiden I', en: 'Vice President I' },
+    name: 'Dr Sharifah Milda',
+    bio: {
+      ms: 'Mengetuai inisiatif ilmu dan penyelidikan bagi memperkukuh kapasiti usahawan serta keputusan berasaskan data.',
+      en: 'Leads knowledge and research initiatives that build entrepreneur capacity and data-informed decisions.',
+    },
+    expertise: [
+      { ms: 'Penyelidikan & akademik', en: 'Research & academia' },
+      { ms: 'Pembangunan kapasiti', en: 'Capacity building' },
+      { ms: 'Khidmat nasihat', en: 'Advisory' },
+    ],
+  },
+  {
+    position: { ms: 'Naib Presiden II', en: 'Vice President II' },
+    name: 'Nasrul Sharuddin',
+    bio: {
+      ms: 'Menerajui penglibatan ahli dan kerjasama cawangan supaya manfaat persatuan sampai ke seluruh Sabah.',
+      en: 'Leads member engagement and branch collaboration so the association’s benefits reach all of Sabah.',
+    },
+    expertise: [
+      { ms: 'Penglibatan ahli', en: 'Member engagement' },
+      { ms: 'Hubungan cawangan', en: 'Branch relations' },
+      { ms: 'Kerjasama komuniti', en: 'Community partnerships' },
+    ],
+  },
+  {
+    position: { ms: 'Setiausaha', en: 'Secretary' },
+    name: 'Sharon June',
+    bio: {
+      ms: 'Mengurus pentadbiran, mesyuarat dan rekod rasmi persatuan serta memastikan tadbir urus yang teratur.',
+      en: 'Manages the association’s administration, meetings and official records, keeping governance in order.',
+    },
+    expertise: [
+      { ms: 'Pentadbiran', en: 'Administration' },
+      { ms: 'Tadbir urus', en: 'Governance' },
+      { ms: 'Komunikasi rasmi', en: 'Official communications' },
+    ],
+  },
+  {
+    position: { ms: 'Timbalan Setiausaha', en: 'Deputy Secretary' },
+    name: 'Suziliana Mo',
+    bio: {
+      ms: 'Menyokong urusan kesetiausahaan dan menerajui platform digital persatuan, termasuk laman web rasmi PESONA.',
+      en: 'Supports secretariat work and leads the association’s digital platforms, including the official PESONA website.',
+    },
+    expertise: [
+      { ms: 'Pembangunan perisian', en: 'Software development' },
+      { ms: 'Transformasi digital', en: 'Digital transformation' },
+      { ms: 'Dokumentasi sistem', en: 'System documentation' },
+    ],
+  },
+  {
+    position: { ms: 'Bendahari', en: 'Treasurer' },
+    name: 'Sofia Saat',
+    bio: {
+      ms: 'Mengurus kewangan persatuan, termasuk belanjawan, kutipan yuran dan laporan kewangan kepada ahli.',
+      en: 'Manages the association’s finances, including budgeting, fee collection and financial reporting to members.',
+    },
+    expertise: [
+      { ms: 'Pengurusan kewangan', en: 'Financial management' },
+      { ms: 'Belanjawan', en: 'Budgeting' },
+      { ms: 'Pelaporan kewangan', en: 'Financial reporting' },
+    ],
+  },
+  {
+    position: { ms: 'Timbalan Bendahari', en: 'Deputy Treasurer' },
+    name: 'Mohd Fadzli',
+    bio: {
+      ms: 'Membantu Bendahari dalam rekod akaun dan pematuhan kewangan bagi memastikan ketelusan dana persatuan.',
+      en: 'Assists the Treasurer with account records and financial compliance to keep the association’s funds transparent.',
+    },
+    expertise: [
+      { ms: 'Perakaunan', en: 'Accounting' },
+      { ms: 'Pematuhan', en: 'Compliance' },
+      { ms: 'Kawalan dalaman', en: 'Internal controls' },
+    ],
+  },
 ]
 
 export const mtLeaders = mtData.map((leader) => ({
