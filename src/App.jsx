@@ -13,26 +13,35 @@ import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 import RsvpModal from './components/RsvpModal.jsx'
 import AdminModal from './components/AdminModal.jsx'
+import useCurrentPage from './hooks/useCurrentPage.js'
 
 export default function App() {
   const [rsvpEvent, setRsvpEvent] = useState(null)
   const [adminOpen, setAdminOpen] = useState(false)
+  const page = useCurrentPage()
+
+  // Only the page picked in the navbar is shown; the navbar and footer stay on every page.
+  const pages = {
+    home: (
+      <>
+        <Hero />
+        <LatestNews />
+      </>
+    ),
+    about: <About />,
+    leadership: <Leadership />,
+    exco: <Exco />,
+    branches: <Branches />,
+    events: <Events onRsvp={setRsvpEvent} />,
+    news: <News />,
+    membership: <Membership />,
+    contact: <Contact />,
+  }
 
   return (
     <>
-      <Navbar />
-      <main id="home">
-        <Hero />
-        <LatestNews />
-        <About />
-        <Leadership />
-        <Exco />
-        <Branches />
-        <Events onRsvp={setRsvpEvent} />
-        <News />
-        <Membership />
-        <Contact />
-      </main>
+      <Navbar currentPage={page} />
+      <main key={page} className="page">{pages[page]}</main>
       <Footer onAdminClick={() => setAdminOpen(true)} />
 
       {rsvpEvent && <RsvpModal eventName={rsvpEvent} onClose={() => setRsvpEvent(null)} />}

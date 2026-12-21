@@ -4,7 +4,7 @@ import { navLinks } from '../data/content.js'
 import { useLang } from '../i18n/LanguageContext.jsx'
 import LanguageSwitch from './LanguageSwitch.jsx'
 
-export default function Navbar() {
+export default function Navbar({ currentPage }) {
   const [open, setOpen] = useState(false)
   const { t } = useLang()
 
@@ -16,7 +16,13 @@ export default function Navbar() {
         </a>
         <nav className={`links${open ? ' open' : ''}`} id="navlinks">
           {navLinks.map((link) => (
-            <a key={link.href} href={link.href} onClick={() => setOpen(false)}>
+            <a
+              key={link.href}
+              href={link.href}
+              className={link.href === `#${currentPage}` ? 'active' : undefined}
+              aria-current={link.href === `#${currentPage}` ? 'page' : undefined}
+              onClick={() => setOpen(false)}
+            >
               {t(link.label)}
             </a>
           ))}
